@@ -10,4 +10,4 @@ def range_from_delay(delay):
     Returns:
     float: The range to the target in meters.
     """
-    return (delay * SPEED_OF_LIGHT) / 2
+    return (delay * SPEED_OF_LIGHT) 
